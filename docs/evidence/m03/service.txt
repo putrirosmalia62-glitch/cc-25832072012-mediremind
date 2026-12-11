@@ -1,0 +1,21 @@
+● cc-m03.service - PTI 2802 M03 Flask Application
+     Loaded: loaded (/etc/systemd/system/cc-m03.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-11-14 18:01:28 WIB; 18min ago
+   Main PID: 77519 (gunicorn)
+      Tasks: 3 (limit: 627)
+     Memory: 31.1M (peak: 31.5M)
+        CPU: 580ms
+     CGroup: /system.slice/cc-m03.service
+             ├─77519 /srv/cc-m03/.venv/bin/python /srv/cc-m03/.venv/bin/gunicorn --workers 1 --threads 2 --bind 127.0.0.1:8000 --timeout 30 --access-logfile - --error-logfile - app:app
+             └─77531 /srv/cc-m03/.venv/bin/python /srv/cc-m03/.venv/bin/gunicorn --workers 1 --threads 2 --bind 127.0.0.1:8000 --timeout 30 --access-logfile - --error-logfile - app:app
+
+Nov 14 18:02:55 cc-m03-25832072012 gunicorn[77531]: 127.0.0.1 - - [14/Nov/2026:18:02:55 +0700] "GET /health HTTP/1.1" 200 91 "-" "curl/8.5.0"
+Nov 14 18:04:14 cc-m03-25832072012 gunicorn[77531]: 127.0.0.1 - - [14/Nov/2026:18:04:14 +0700] "GET / HTTP/1.1" 200 782 "-" "curl/8.5.0"
+Nov 14 18:04:14 cc-m03-25832072012 gunicorn[77531]: 127.0.0.1 - - [14/Nov/2026:18:04:14 +0700] "GET /health HTTP/1.1" 200 91 "-" "curl/8.5.0"
+Nov 14 18:06:20 cc-m03-25832072012 gunicorn[77531]: 127.0.0.1 - - [14/Nov/2026:18:06:20 +0700] "GET /health HTTP/1.1" 200 91 "-" "curl/8.21.0"
+Nov 14 18:07:51 cc-m03-25832072012 gunicorn[77531]: 127.0.0.1 - - [14/Nov/2026:18:07:51 +0700] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.21.0"
+Nov 14 18:15:36 cc-m03-25832072012 gunicorn[77531]: 127.0.0.1 - - [14/Nov/2026:18:15:36 +0700] "GET / HTTP/1.1" 200 782 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+Nov 14 18:15:36 cc-m03-25832072012 gunicorn[77531]: 127.0.0.1 - - [14/Nov/2026:18:15:36 +0700] "GET /static/style.css HTTP/1.1" 200 0 "http://15.134.62.116/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+Nov 14 18:15:36 cc-m03-25832072012 gunicorn[77531]: 127.0.0.1 - - [14/Nov/2026:18:15:36 +0700] "GET /favicon.ico HTTP/1.1" 404 207 "http://15.134.62.116/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+Nov 14 18:16:26 cc-m03-25832072012 gunicorn[77531]: 127.0.0.1 - - [14/Nov/2026:18:16:26 +0700] "GET /health HTTP/1.1" 200 91 "http://15.134.62.116/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+Nov 14 18:16:56 cc-m03-25832072012 gunicorn[77531]: 127.0.0.1 - - [14/Nov/2026:18:16:56 +0700] "GET /api/info HTTP/1.1" 200 116 "http://15.134.62.116/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
