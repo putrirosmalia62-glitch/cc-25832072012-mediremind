@@ -54,7 +54,7 @@ data pasien nyata tanpa izin.
 - Waktu 16 pertemuan (M03–M16)
 
 ## Acceptance Criteria M03
-- [ ] Aplikasi baseline dapat diakses lewat browser
-- [ ] GET /health mengembalikan HTTP 200
-- [ ] Backend hanya listen di loopback
-- [ ] Tidak ada secret di repository
+- [x] Aplikasi baseline dapat diakses lewat browser
+- [x] GET /health mengembalikan HTTP 200
+- [x] Backend hanya listen di loopback
+- [x] Tidak ada secret di repository
